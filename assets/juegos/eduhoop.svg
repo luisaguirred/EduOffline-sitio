@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="EduHoop">
+  <title>EduHoop</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9F43"/><stop offset="1" stop-color="#E8590C"/></linearGradient></defs>
+  <rect x="8" y="8" width="496" height="496" rx="118" fill="url(#g)"/>
+  <!-- tablero, aro y red -->
+  <rect x="150" y="64" width="212" height="132" rx="14" fill="none" stroke="#FFFFFF" stroke-width="18"/>
+  <rect x="216" y="112" width="80" height="60" rx="6" fill="none" stroke="#FFFFFF" stroke-width="12"/>
+  <ellipse cx="256" cy="200" rx="74" ry="16" fill="none" stroke="#FFFFFF" stroke-width="16"/>
+  <path d="M190 206 L214 268 L298 268 L322 206 M214 268 L238 206 M298 268 L274 206 M256 206 L256 268" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" opacity=".9"/>
+  <!-- balón -->
+  <circle cx="256" cy="372" r="84" fill="#FFFFFF"/>
+  <g fill="none" stroke="#E8590C" stroke-width="11" stroke-linecap="round">
+    <path d="M172 372 H340"/><path d="M256 288 V456"/>
+    <path d="M196 312 Q236 372 196 432"/><path d="M316 312 Q276 372 316 432"/>
+  </g>
+</svg>
