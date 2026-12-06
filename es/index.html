@@ -12,14 +12,14 @@
 <link rel="icon" href="../assets/eduoffline-app-icon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="../assets/icono.png">
 <link rel="stylesheet" href="../fuentes.css?v=20261115e">
-<link rel="stylesheet" href="../styles.css?v=20261115e">
+<link rel="stylesheet" href="../styles.css?v=20261205a">
 <script src="../tema.js?v=20261115e"></script>
 </head>
 <body>
 <header class="top">
   <a class="brand" href="#inicio" aria-label="EduOffline, inicio"><img class="logo-l" src="../assets/eduoffline-horizontal.svg" alt="EduOffline" height="26"><img class="logo-d" src="../assets/eduoffline-horizontal-dark.svg" alt="" height="26"></a>
   <nav class="nav" id="menu-principal" aria-label="Principal" data-light>
-    <a href="#inicio" class="light-item">Inicio</a>
+    <a href="#novedades" class="light-item">Novedades</a>
     <a href="#funciones" class="light-item">Funciones</a>
     <a href="#mas-funciones" class="light-item">Más funciones</a>
     <a href="#juegos" class="light-item">Juegos</a>
@@ -73,6 +73,13 @@
     <figure class="demo-video"><div class="demo-frame"><video src="../assets/videos/demo-es.mp4" poster="../assets/videos/demo-es.webp" width="1280" height="720" muted loop playsinline controls controlslist="nodownload noplaybackrate" disablepictureinpicture preload="none" aria-label="Video: EduOffline en 40 segundos — red del salón, juegos en vivo, modo examen y calificaciones"></video><button type="button" class="demo-sound" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Activar sonido</span></button></div></figure>
   </section>
 
+  <section class="band news" id="novedades" data-spy>
+    <header class="band-h"><span>Novedades</span><span>Versión 1.0</span></header>
+    <h2 class="big">EduOffline 1.0 <em>lo nuevo</em></h2>
+    <figure class="demo-video news-video"><div class="demo-frame"><video src="../assets/videos/novedades-es.mp4" poster="../assets/videos/novedades-es.webp" width="1280" height="720" controls playsinline controlslist="nodownload" preload="none" aria-label="Video: novedades de EduOffline 1.0 — Modo clase, práctica, EduPeriodic, diccionarios, juegos nuevos y temas de temporada"><track kind="captions" src="../assets/videos/novedades-es.vtt" srclang="es" label="Español"></video></div></figure>
+    <ul class="news-list"><li><strong>Modo clase</strong>La computadora muestra una pantalla pensada para el proyector y tú la controlas desde tu celular. Con un toque regresas al Modo trabajo.</li><li><strong>Practicar con el grupo</strong>Abre un examen tal como lo ve el alumno y resuélvanlo juntos. No se guarda nada.</li><li><strong>Pestaña Practicar</strong>En cada unidad, los alumnos repasan con tarjetas, quiz rápido, emparejar, escríbelo y verdadero o falso.</li><li><strong>EduPeriodic</strong>Una tabla periódica interactiva: ficha de cada elemento, modelo atómico que cambia con isótopos e iones, actividades y sesiones en vivo.</li><li><strong>Diccionarios</strong>Diccionarios básicos de inglés y español que se abren junto a cualquier tarea, sin internet.</li><li><strong>Dos juegos nuevos</strong>EduHoop, para clasificar con tiros de baloncesto, y EduTorch, memoria visual con una linterna.</li><li><strong>Temas de temporada</strong>El panel del alumno se viste para diecisiete festividades. Tú eliges las fechas y la intensidad.</li></ul>
+  </section>
+
   <section class="band" id="funciones" data-spy>
     <header class="band-h"><span>01 / Funciones</span><span>Todo el curso en un lugar</span></header>
     <h2 class="big">Una sola herramienta <em>para toda la clase</em></h2>
@@ -102,7 +109,7 @@
       </article>
       <article class="panel" role="tabpanel" id="p-vivo" aria-labelledby="t-vivo" hidden>
         <div><h3>La clase ocurre en tiempo real</h3><p>Presenta diapositivas sincronizadas, lanza preguntas, envía avisos y mide la participación desde tu pantalla.</p></div>
-        <ul><li data-info="Mientras proyectas tus diapositivas, cada alumno recibe en su dispositivo la pregunta, encuesta, imagen o video que preparaste para esa diapositiva.">Presentaciones con preguntas</li><li data-info="Envía en segundos un mensaje, una encuesta, una pregunta de verdadero o falso o de opción múltiple, y ve las respuestas de inmediato.">Avisos y encuestas en vivo</li><li data-info="Un temporizador visible en tu pantalla y en la de los alumnos, y una ruleta para elegir quién participa.">Temporizador y alumno al azar</li><li data-info="Catorce juegos multijugador para repasar, con puntos que pueden sumarse a la calificación de la unidad si así lo decides.">Juegos para todo el grupo</li></ul>
+        <ul><li data-info="Mientras proyectas tus diapositivas, cada alumno recibe en su dispositivo la pregunta, encuesta, imagen o video que preparaste para esa diapositiva.">Presentaciones con preguntas</li><li data-info="Envía en segundos un mensaje, una encuesta, una pregunta de verdadero o falso o de opción múltiple, y ve las respuestas de inmediato.">Avisos y encuestas en vivo</li><li data-info="Un temporizador visible en tu pantalla y en la de los alumnos, y una ruleta para elegir quién participa.">Temporizador y alumno al azar</li><li data-info="Quince juegos multijugador para repasar, con puntos que pueden sumarse a la calificación de la unidad si así lo decides.">Juegos para todo el grupo</li></ul>
         <div class="shots single"><figure class="shot"><img src="../assets/capturas/aviso.webp" alt="Ventana para enviar una pregunta de opción múltiple a toda la clase" width="960" height="948" loading="lazy"><figcaption>Lanza una pregunta a toda la clase en segundos.</figcaption></figure></div>
       </article>
       <article class="panel" role="tabpanel" id="p-movil" aria-labelledby="t-movil" hidden>
@@ -244,6 +251,11 @@
         <article class="gg-item" id="gg-eduhoop" aria-label="EduHoop">
         <figure class="shot phone gg-video"><video src="../assets/videos/eduhoop.mp4" poster="../assets/videos/eduhoop.webp" width="320" height="640" muted loop playsinline preload="none" aria-label="Video: EduHoop en el celular de un alumno"></video></figure>
         <div><span class="tag">Clasificación con baloncesto</span><p>Cada alumno recibe una palabra o imagen, toca la canasta de su categoría y mantiene LANZAR para soltar en el punto justo. Encestar en la canasta correcta da puntos; una canasta limpia y las rachas dan puntos extra. Modos: Clásico, Contrarreloj, Racha y Desafío.</p></div>
+        </article></li>
+      <li class="gg-row" id="edutorch"><h3 class="gg-h"><button type="button" class="gg-btn" aria-expanded="false" aria-controls="gg-edutorch"><img src="../assets/juegos/edutorch.svg" alt="" class="gg-ic"><span class="gg-name">EduTorch</span><span class="gg-plus" aria-hidden="true"></span></button></h3>
+        <article class="gg-item gg-wide" id="gg-edutorch" aria-label="EduTorch">
+        <figure class="shot gg-video landscape"><video src="../assets/videos/edutorch.mp4" poster="../assets/videos/edutorch.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="Video: EduTorch, una habitación iluminada con una linterna"></video></figure>
+        <div><span class="tag">Memoria con linterna</span><p>Cada alumno explora una habitación a oscuras con una linterna y después responde qué vio: qué objetos había, sus colores, cuántos y dónde. Sirve para vocabulario, material de laboratorio o cualquier tema que se pueda observar. En el Modo clase tú mueves la linterna en el proyector.</p></div>
         </article></li>
     </ul>
     </div>
