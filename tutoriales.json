@@ -249,6 +249,21 @@
       }
     },
     {
+      "id": "18",
+      "bloque": "salon",
+      "archivo": "18-pizarron",
+      "es": {
+        "titulo": "Pizarrón interactivo",
+        "descripcion": "Escribe con la pluma en el proyector, usa plantillas e instrumentos, comparte el pizarrón en vivo con los celulares de tus alumnos y graba tus explicaciones.",
+        "duracion": "1:57"
+      },
+      "en": {
+        "titulo": "Interactive whiteboard",
+        "descripcion": "Write with your pen on the projector, use templates and instruments, share the board live with your students' phones, and record your explanations.",
+        "duracion": "1:42"
+      }
+    },
+    {
       "id": "16",
       "bloque": "mantenimiento",
       "archivo": "16-respaldos-y-actualizaciones",
