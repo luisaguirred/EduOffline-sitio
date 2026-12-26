@@ -94,6 +94,8 @@
   },{rootMargin:'-30% 0px -50% 0px',threshold:[0,.01,.25,.5,.75,1]});
   document.querySelectorAll('[data-spy]').forEach(s=>spy.observe(s));
   nav.items.forEach(a=>a.addEventListener('click',()=>nav.setActive(a)));
+  // Página propia (p. ej. Tutoriales con el menú del inicio): su enlace queda encendido.
+  const here=nav.items.find(a=>a.getAttribute('aria-current')==='page');if(here)nav.setActive(here);
 
   // Pestañas de funciones (solo en la portada).
   const tabsRoot=document.querySelector('[data-tabs]');

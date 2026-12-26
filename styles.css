@@ -494,3 +494,5 @@ main :is(p,li,dd,td,figcaption):not(:where(.hero-in *,.final *,.lightbox *,.m3d-
 .tu-title{font-weight:700;line-height:1.35}
 .tu-error{color:var(--muted)}
 @media (max-width:860px){.tu-now{grid-template-columns:minmax(0,1fr)}}
+/* Menú de escritorio: con «Tutoriales» son 10 secciones; un poco menos de espacio para que quepan a 1440 px. */
+@media(min-width:821px){.nav .light-item{padding:7px 11px}}

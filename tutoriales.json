@@ -1,16 +1,282 @@
 {
   "base": "https://luisaguirred.github.io/EduOffline-tutoriales/",
   "bloques": [
-    {"id": "inicio", "es": "Primeros pasos", "en": "Getting started"},
-    {"id": "clases", "es": "Clases y evaluación", "en": "Classes and grading"},
-    {"id": "salon", "es": "En el salón", "en": "In the classroom"},
-    {"id": "mantenimiento", "es": "Mantenimiento y celular", "en": "Maintenance and phone"}
+    {
+      "id": "inicio",
+      "es": "Primeros pasos",
+      "en": "Getting started"
+    },
+    {
+      "id": "clases",
+      "es": "Clases y evaluación",
+      "en": "Classes and grading"
+    },
+    {
+      "id": "salon",
+      "es": "En el salón",
+      "en": "In the classroom"
+    },
+    {
+      "id": "mantenimiento",
+      "es": "Mantenimiento y celular",
+      "en": "Maintenance and phone"
+    }
   ],
   "videos": [
     {
-      "id": "01", "bloque": "inicio", "archivo": "01-instalar-y-crear-cuenta",
-      "es": {"titulo": "Instalar EduOffline y crear tu cuenta", "descripcion": "Descarga el instalador, instálalo y crea tu cuenta de maestro en unos minutos, sin internet.", "duracion": "1:25"},
-      "en": {"titulo": "Install EduOffline and create your account", "descripcion": "Download the installer, set it up, and create your teacher account in a few minutes, no internet needed.", "duracion": "1:18"}
+      "id": "01",
+      "bloque": "inicio",
+      "archivo": "01-instalar-y-crear-cuenta",
+      "es": {
+        "titulo": "Instalar EduOffline y crear tu cuenta",
+        "descripcion": "Descarga el instalador, instálalo y crea tu cuenta de maestro en unos minutos, sin internet.",
+        "duracion": "1:25"
+      },
+      "en": {
+        "titulo": "Install EduOffline and create your account",
+        "descripcion": "Download the installer, set it up, and create your teacher account in a few minutes, no internet needed.",
+        "duracion": "1:18"
+      }
+    },
+    {
+      "id": "02",
+      "bloque": "inicio",
+      "archivo": "02-configurar-el-router",
+      "es": {
+        "titulo": "Configurar el router del salón (Xiaomi AX3000T)",
+        "descripcion": "Arma una red wifi propia para tu salón, sin internet, y deja fija la dirección de EduOffline.",
+        "duracion": "1:45"
+      },
+      "en": {
+        "titulo": "Set up your classroom router (Xiaomi AX3000T)",
+        "descripcion": "Set up your own classroom Wi-Fi network, no internet needed, and keep the EduOffline address from changing.",
+        "duracion": "1:39"
+      }
+    },
+    {
+      "id": "03",
+      "bloque": "inicio",
+      "archivo": "03-conectar-a-los-alumnos",
+      "es": {
+        "titulo": "Conectar a los alumnos",
+        "descripcion": "Tus alumnos entran desde su celular conectados a la misma red wifi, escaneando un código QR.",
+        "duracion": "0:49"
+      },
+      "en": {
+        "titulo": "Connect your students",
+        "descripcion": "Students join from their phones on the same Wi-Fi network by scanning a QR code.",
+        "duracion": "0:40"
+      }
+    },
+    {
+      "id": "04",
+      "bloque": "inicio",
+      "archivo": "04-clase-y-alumnos",
+      "es": {
+        "titulo": "Crear una clase y registrar a tus alumnos",
+        "descripcion": "Crea tu clase y comparte su código para que los alumnos se registren solos, o regístralos tú.",
+        "duracion": "1:08"
+      },
+      "en": {
+        "titulo": "Create a class and register your students",
+        "descripcion": "Create your class and share its code so students can sign up on their own, or register them yourself.",
+        "duracion": "1:05"
+      }
+    },
+    {
+      "id": "05",
+      "bloque": "inicio",
+      "archivo": "05-asistencia",
+      "es": {
+        "titulo": "Pasar lista: con QR o autorregistro",
+        "descripcion": "Pasa lista escaneando el código QR de cada alumno con tu celular, o deja que ellos se marquen solos.",
+        "duracion": "2:02"
+      },
+      "en": {
+        "titulo": "Take attendance: QR or self check-in",
+        "descripcion": "Take attendance by scanning each student's QR code with your phone, or let students check themselves in.",
+        "duracion": "1:52"
+      }
+    },
+    {
+      "id": "06",
+      "bloque": "clases",
+      "archivo": "06-unidades-y-asignaciones",
+      "es": {
+        "titulo": "Unidades y asignaciones",
+        "descripcion": "Organiza tu curso por unidades y crea tareas, formularios, proyectos y más.",
+        "duracion": "1:04"
+      },
+      "en": {
+        "titulo": "Units and assignments",
+        "descripcion": "Organize your course into units and create homework, forms, projects, and more.",
+        "duracion": "0:58"
+      }
+    },
+    {
+      "id": "07",
+      "bloque": "clases",
+      "archivo": "07-formulario",
+      "es": {
+        "titulo": "Crear un formulario o un examen",
+        "descripcion": "Arma cuestionarios con muchos tipos de pregunta que se califican solos.",
+        "duracion": "1:28"
+      },
+      "en": {
+        "titulo": "Create a form or an exam",
+        "descripcion": "Build quizzes with many question types that grade themselves.",
+        "duracion": "1:16"
+      }
+    },
+    {
+      "id": "08",
+      "bloque": "clases",
+      "archivo": "08-banco-de-reactivos",
+      "es": {
+        "titulo": "Banco de reactivos",
+        "descripcion": "Guarda tus preguntas para reutilizarlas y arma exámenes distintos para cada alumno.",
+        "duracion": "1:00"
+      },
+      "en": {
+        "titulo": "Question banks",
+        "descripcion": "Save your questions to reuse them and build a different exam for each student.",
+        "duracion": "0:52"
+      }
+    },
+    {
+      "id": "09",
+      "bloque": "clases",
+      "archivo": "09-modo-examen",
+      "es": {
+        "titulo": "Modo Examen",
+        "descripcion": "Aplica exámenes con tiempo límite, inicio para todos a la vez y supervisión en vivo.",
+        "duracion": "1:20"
+      },
+      "en": {
+        "titulo": "Exam Mode",
+        "descripcion": "Give timed exams that everyone starts together, with live monitoring.",
+        "duracion": "1:11"
+      }
+    },
+    {
+      "id": "10",
+      "bloque": "clases",
+      "archivo": "10-por-calificar",
+      "es": {
+        "titulo": "Por calificar y calificación rápida",
+        "descripcion": "Todo lo pendiente de todas tus clases en una lista, y califica alumno por alumno con tu rúbrica.",
+        "duracion": "0:34"
+      },
+      "en": {
+        "titulo": "To Grade and quick grading",
+        "descripcion": "Everything pending from all your classes in one list, graded student by student with your rubric.",
+        "duracion": "0:31"
+      }
+    },
+    {
+      "id": "11",
+      "bloque": "clases",
+      "archivo": "11-evaluacion",
+      "es": {
+        "titulo": "Evaluación del grupo",
+        "descripcion": "El panorama de tu grupo, los alumnos en riesgo, los criterios de cada unidad y los reportes.",
+        "duracion": "0:52"
+      },
+      "en": {
+        "titulo": "Class grading",
+        "descripcion": "See the big picture for your class, students at risk, each unit's criteria, and reports.",
+        "duracion": "0:48"
+      }
+    },
+    {
+      "id": "12",
+      "bloque": "salon",
+      "archivo": "12-modo-clase",
+      "es": {
+        "titulo": "Modo clase y tu celular como control",
+        "descripcion": "Una pantalla pensada para el proyector, sin datos privados, que controlas desde tu celular.",
+        "duracion": "0:56"
+      },
+      "en": {
+        "titulo": "Class Mode and your phone as a remote",
+        "descripcion": "A projector-friendly screen with no private data, controlled from your phone.",
+        "duracion": "0:53"
+      }
+    },
+    {
+      "id": "13",
+      "bloque": "salon",
+      "archivo": "13-juegos",
+      "es": {
+        "titulo": "Juegos en vivo",
+        "descripcion": "Repasa con quince juegos multijugador: la pregunta en el proyector y las respuestas desde el celular.",
+        "duracion": "0:48"
+      },
+      "en": {
+        "titulo": "Live games",
+        "descripcion": "Review with fifteen multiplayer games: the question on the projector and answers from students' phones.",
+        "duracion": "0:45"
+      }
+    },
+    {
+      "id": "14",
+      "bloque": "salon",
+      "archivo": "14-presentaciones",
+      "es": {
+        "titulo": "Presentaciones en vivo",
+        "descripcion": "Acompaña tu presentación con contenido que aparece en el celular de cada alumno al ritmo de tus diapositivas.",
+        "duracion": "0:51"
+      },
+      "en": {
+        "titulo": "Live presentations",
+        "descripcion": "Pair your slides with content that appears on each student's phone as you present.",
+        "duracion": "0:47"
+      }
+    },
+    {
+      "id": "15",
+      "bloque": "salon",
+      "archivo": "15-practicar",
+      "es": {
+        "titulo": "Pestaña Practicar del alumno",
+        "descripcion": "Los alumnos repasan cada unidad con tarjetas y juegos cortos, sin que cuente para la calificación.",
+        "duracion": "0:35"
+      },
+      "en": {
+        "titulo": "The student Practice tab",
+        "descripcion": "Students review each unit with flashcards and short games that don't count toward their grade.",
+        "duracion": "0:33"
+      }
+    },
+    {
+      "id": "16",
+      "bloque": "mantenimiento",
+      "archivo": "16-respaldos-y-actualizaciones",
+      "es": {
+        "titulo": "Respaldos y actualizaciones",
+        "descripcion": "Guarda una copia de tus clases y mantén EduOffline al día sin perder tus datos.",
+        "duracion": "0:34"
+      },
+      "en": {
+        "titulo": "Backups and updates",
+        "descripcion": "Keep a copy of your classes and keep EduOffline up to date without losing your data.",
+        "duracion": "0:32"
+      }
+    },
+    {
+      "id": "17",
+      "bloque": "mantenimiento",
+      "archivo": "17-celular-del-maestro",
+      "es": {
+        "titulo": "Tu celular de maestro",
+        "descripcion": "Pasa lista, califica, manda avisos e inicia juegos desde tu celular, sin acercarte a la computadora.",
+        "duracion": "0:41"
+      },
+      "en": {
+        "titulo": "Your teacher phone",
+        "descripcion": "Take attendance, grade, send notices, and start games from your phone, without going back to the computer.",
+        "duracion": "0:38"
+      }
     }
   ]
 }
