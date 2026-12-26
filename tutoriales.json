@@ -1,0 +1,16 @@
+{
+  "base": "https://luisaguirred.github.io/EduOffline-tutoriales/",
+  "bloques": [
+    {"id": "inicio", "es": "Primeros pasos", "en": "Getting started"},
+    {"id": "clases", "es": "Clases y evaluación", "en": "Classes and grading"},
+    {"id": "salon", "es": "En el salón", "en": "In the classroom"},
+    {"id": "mantenimiento", "es": "Mantenimiento y celular", "en": "Maintenance and phone"}
+  ],
+  "videos": [
+    {
+      "id": "01", "bloque": "inicio", "archivo": "01-instalar-y-crear-cuenta",
+      "es": {"titulo": "Instalar EduOffline y crear tu cuenta", "descripcion": "Descarga el instalador, instálalo y crea tu cuenta de maestro en unos minutos, sin internet.", "duracion": "1:25"},
+      "en": {"titulo": "Install EduOffline and create your account", "descripcion": "Download the installer, set it up, and create your teacher account in a few minutes, no internet needed.", "duracion": "1:18"}
+    }
+  ]
+}

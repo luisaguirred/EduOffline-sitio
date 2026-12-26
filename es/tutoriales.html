@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'sha256-PXtZZkJMMyc18o/DN1ZEFOJ2qEGq95IQbVaJFMOXOb0='; img-src 'self' data: blob: https://luisaguirred.github.io; media-src 'self' https://luisaguirred.github.io; font-src 'self'; connect-src 'self' data: blob:; worker-src 'self' blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Videos tutoriales · EduOffline</title>
+<meta name="description" content="Videos cortos para aprender a usar EduOffline paso a paso, en español.">
+<link rel="alternate" hreflang="en" href="../tutoriales.html">
+<link rel="alternate" hreflang="es" href="tutoriales.html">
+<link rel="alternate" hreflang="x-default" href="../tutoriales.html">
+<link rel="icon" href="../assets/eduoffline-app-icon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/icono.png">
+<link rel="stylesheet" href="../fuentes.css?v=20261115e">
+<link rel="stylesheet" href="../styles.css?v=20261226a">
+<script src="../tema.js?v=20261115e"></script>
+</head>
+<body class="fn-page">
+<header class="top">
+  <a class="brand" href="index.html" aria-label="EduOffline, inicio"><img class="logo-l" src="../assets/eduoffline-horizontal.svg" alt="EduOffline" height="26"><img class="logo-d" src="../assets/eduoffline-horizontal-dark.svg" alt="" height="26"></a>
+  <nav class="nav fn-nav" id="menu-principal" aria-label="Secciones" data-light>
+    <a href="#tutoriales" class="light-item">Tutoriales</a>
+    <a href="funciones.html" class="light-item">Funciones</a>
+    <a href="index.html#instalacion" class="light-item">Instalación</a>
+  </nav>
+  <div class="top-end">
+    <button class="menu-btn" type="button" aria-label="Abrir el menú" aria-expanded="false" aria-controls="menu-principal"><span aria-hidden="true"></span></button>
+    <a class="lang" href="../tutoriales.html" hreflang="en" lang="en" aria-label="View this page in English">EN</a>
+    <button class="theme" type="button" aria-label="Cambiar entre tema claro y oscuro"><span aria-hidden="true"></span></button>
+    <a class="top-cta" href="index.html#descargar">Obtener EduOffline</a>
+  </div>
+</header>
+<main>
+  <section class="band fn-hero">
+    <header class="band-h"><span><a href="index.html">← Inicio</a></span><span>Aprende paso a paso</span></header>
+    <h1 class="big">Videos <em>tutoriales</em></h1>
+    <p class="fn-intro">Videos cortos, de uno a dos minutos, que explican una sola tarea cada uno. Con subtítulos y una escuela de ejemplo con datos inventados.</p>
+  </section>
+
+  <section class="band" id="tutoriales" data-json="../tutoriales.json" data-spy>
+    <header class="band-h"><span>Ahora</span><span>Todos los tutoriales</span></header>
+    <div class="tu-now">
+      <div class="tu-frame"><video class="tu-video" width="1920" height="1080" controls playsinline preload="none" crossorigin="anonymous" controlslist="nodownload"></video></div>
+      <div class="tu-now-text"><h2 class="tu-now-title"></h2><p class="tu-now-desc"></p><p class="tu-now-meta"></p></div>
+    </div>
+    <div class="tu-grid"></div>
+  </section>
+</main>
+<footer class="foot"><img src="../assets/eduoffline-app-icon.svg" alt="" width="20" height="20"><span>EduOffline © 2026</span><span><a href="index.html">Volver al inicio</a></span><span><a href="privacidad.html">Aviso de privacidad</a></span></footer>
+<div class="ruler" aria-hidden="true"><span id="ruler-mark"></span></div>
+<script src="../main.js?v=20261115e"></script>
+<script src="../logo-fx.js?v=20261115e"></script>
+<script src="../tutoriales.js?v=20261226a"></script>
+</body>
+</html>
